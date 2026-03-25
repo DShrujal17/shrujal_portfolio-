@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shrujal Doshi - Software Engineer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+</head>
+<body>
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <!-- Requested Navbar Structure -->
+    <nav class="navbar">
+        <div class="logo">SD.<span>Portfolio</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#about">About me</a></li>
+            <li><a href="#contact" class="btn-nav">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Original 3D Hero Section restored & improved -->
+    <main class="hero-section" id="home">
+        <!-- Left Side: Large Photo instead of text -->
+        <div class="hero-photo-container">
+            <div class="large-avatar-ring">
+                <img src="Photo/Photo.jpeg" alt="Shrujal Doshi" class="large-avatar-img">
+            </div>
+            <h1 class="photo-name-title">Shrujal Doshi</h1>
+            <h3 class="photo-role-title">Computer Engineering Student</h3>
+            
+            <div class="hero-buttons">
+                <a href="#projects" class="btn-primary glow-effect">View Work</a>
+                <a href="#about" class="btn-secondary">More About Me</a>
+            </div>
+        </div>
+
+        <div class="hero-visuals" id="hero-visuals">
+            <div class="tilt-card" id="tilt-card">
+                <div class="card-glare"></div>
+                
+                <div class="card-content">
+                    <div class="window-controls">
+                        <span class="dot close"></span>
+                        <span class="dot minimize"></span>
+                        <span class="dot maximize"></span>
+                    </div>
+
+                    <!-- Empty Profile Area (Moved photo to the left) -->
+                    <!-- We now only display the code snippet here -->
+
+                    <div class="code-snippet">
+                        <pre><code>
+<span class="keyword">const</span> <span class="property">developer</span> = {
+    <span class="property">name</span>: <span class="string">"Shrujal Doshi"</span>,
+    <span class="property">role</span>: <span class="string">"Software Engineer"</span>,
+    <span class="property">passion</span>: <span class="string">"Building the Future"</span>,
+    <span class="property">status</span>: <span class="string">"Available for Hire"</span>
+};
+
+<span class="property">developer</span>.<span class="keyword">initialize</span>();
+                        </code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <h2 class="section-title">About <span>Me</span></h2>
+        
+        <div class="about-container">
+            <!-- Left Side: Text and Skills -->
+            <div class="about-left">
+                <div class="about-text-box">
+                    <p>
+                        I am pursuing a B.Tech in Computer Engineering at Dharmsinh Desai University, currently in my 6th semester, with a CPI of 8.92 in my 4th semester. I have a strong passion for web development, coding and programming.
+                    </p>
+                    <p>
+                        I enjoy creating intuitive applications, tackling challenging problems, and exploring emerging technologies. My aspiration is to become a skilled full-stack developer and contribute to building impactful and innovative software solutions.
+                    </p>
+                </div>
+                
+                <div class="about-skills">
+                    <div class="skill-pill">
+                        <span class="skill-icon" style="color: #ff5e3a;">&lt;/&gt;</span> DSA Enthusiast
+                    </div>
+                    <div class="skill-pill">
+                        <span class="skill-icon" style="color: #ffb703;">💡</span> Problem Solver
+                    </div>
+                    <div class="skill-pill">
+                        <span class="skill-icon" style="color: #ff4d4d;">🚀</span> Future Tech
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side: Education Timeline -->
+            <div class="about-right">
+                <div class="edu-card">
+                    <div class="edu-header">B.Tech.</div>
+                    <div class="edu-body">Dharmsinh Desai University - Nadiad | CPI: 8.92/10 | 2023 - 2027</div>
+                </div>
+                <div class="edu-card">
+                    <div class="edu-header">HSC, Science</div>
+                    <div class="edu-body">Infinity School - Lunawada | PR: 98.03 | 2021 - 2023</div>
+                </div>
+                <div class="edu-card">
+                    <div class="edu-header">SSC</div>
+                    <div class="edu-body">Kalrav Vidhya Mandir - Lunawada | PR: 99.71 | 2020 - 2021</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <h2 class="section-title">My <span>Skills</span></h2>
+        
+        <!-- Floating Skill Orbs Area -->
+        <div class="skills-universe">
+            <div class="skill-orb orb-1"><i class="devicon-cplusplus-plain colored"></i><span>C++</span></div>
+            <div class="skill-orb orb-2"><i class="devicon-javascript-plain colored"></i><span>JS</span></div>
+            <div class="skill-orb orb-3"><i class="devicon-react-original colored"></i><span>React</span></div>
+            <div class="skill-orb orb-4"><i class="devicon-java-plain colored"></i><span>Java</span></div>
+            <div class="skill-orb orb-5"><i class="devicon-python-plain colored"></i><span>Python</span></div>
+            <div class="skill-orb orb-6"><i class="devicon-nodejs-plain colored"></i><span>Node</span></div>
+            <div class="skill-orb orb-7"><i class="devicon-mongodb-plain colored"></i><span>MongoDB</span></div>
+            <div class="skill-orb orb-8"><i class="devicon-docker-plain colored"></i><span>Docker</span></div>
+            <div class="skill-orb orb-9"><i class="devicon-c-plain colored"></i><span>C</span></div>
+            <div class="skill-orb orb-10"><i class="devicon-spring-original colored"></i><span>Spring</span></div>
+            <div class="skill-orb orb-11"><i class="devicon-django-plain" style="color: #092e20;"></i><span>Django</span></div>
+            <div class="skill-orb orb-12"><i class="devicon-mysql-plain colored"></i><span>MySQL</span></div>
+            <div class="skill-orb orb-13"><i class="devicon-flutter-plain colored"></i><span>Flutter</span></div>
+            <div class="skill-orb orb-14"><i class="devicon-github-original" style="color: #ffffff;"></i><span>GitHub</span></div>
+            <div class="skill-orb orb-15"><i class="devicon-php-plain colored"></i><span>PHP</span></div>
+            <div class="skill-orb orb-16"><i class="devicon-express-original" style="color: #ffffff;"></i><span>Express</span></div>
+        </div>
+
+        <!-- Structured Skills Grid -->
+        <div class="skills-grid">
+            <div class="skill-category-card">
+                <h3>Programming Languages</h3>
+                <ul>
+                    <li>C++</li>
+                    <li>C</li>
+                    <li>Python</li>
+                    <li>Java</li>
+                    <li>JavaScript</li>
+                    <li>PHP</li>
+                </ul>
+            </div>
+            <div class="skill-category-card">
+                <h3>Frameworks</h3>
+                <ul>
+                    <li>Spring Boot</li>
+                    <li>Django</li>
+                    <li>Flutter</li>
+                    <li>React</li>
+                    <li>Node.js</li>
+                    <li>Express.js</li>
+                </ul>
+            </div>
+            <div class="skill-category-card">
+                <h3>Databases</h3>
+                <ul>
+                    <li>MySQL</li>
+                    <li>MongoDB</li>
+                </ul>
+            </div>
+            <div class="skill-category-card">
+                <h3>Tools</h3>
+                <ul>
+                    <li>GitHub</li>
+                    <li>Postman</li>
+                    <li>MySQL/Oracle</li>
+                    <li>Linux</li>
+                    <li>MongoDB</li>
+                    <li>Docker</li>
+                </ul>
+            </div>
+            <div class="skill-category-card">
+                <h3>Core Concepts</h3>
+                <ul>
+                    <li>OOP</li>
+                    <li>DBMS</li>
+                    <li>REST APIs</li>
+                    <li>Advanced Algorithms</li>
+                </ul>
+            </div>
+            <div class="skill-category-card">
+                <h3>Soft Skills</h3>
+                <ul>
+                    <li>Problem Solving</li>
+                    <li>Critical Thinking</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
